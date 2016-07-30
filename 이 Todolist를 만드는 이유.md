@@ -1,3 +1,3 @@
-- 여러 todolist, project Management Tool 등이 있지만, 현재(2016.06)에도 내 사용습관에 맞는 건 없다.
+- 여러 todolist, project Management Tool 등이 있지만, 내 사용습관에 맞는 건 없다.
 - 다른 프로그램들을 많이 사용해는데 그들이 가이드하는 방법에 나를 맞출 수 있지만, 불편하다.
-- 나의 생산성을 높이기 위해 내가 쓰고 싶은 Todolist를 만든다.
+- 내가 쓰고 싶은 Todolist를 만든다.
