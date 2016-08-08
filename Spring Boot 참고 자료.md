@@ -42,4 +42,5 @@ Spring Boot의 레퍼런스 가이드 문서이다.
 - //[55.1 Cloud Foundry](http://docs.spring.io/spring-boot/docs/1.4.1.BUILD-SNAPSHOT/reference/htmlsingle/#cloud-deployment-cloud-foundry)
 - //[55.4 Boxfuse and Amazon Web Services](http://docs.spring.io/spring-boot/docs/1.4.1.BUILD-SNAPSHOT/reference/htmlsingle/#cloud-deployment-boxfuse)
 - [56. Installing Spring Boot applications](http://docs.spring.io/spring-boot/docs/1.4.1.BUILD-SNAPSHOT/reference/htmlsingle/#deployment-install)
-- 
+- [65. Spring Boot Gradle plugin](http://docs.spring.io/spring-boot/docs/1.4.0.RELEASE/reference/htmlsingle/#build-tool-plugins-gradle-plugin)
+- [Part IX. ‘How-to’ guides](http://docs.spring.io/spring-boot/docs/1.4.0.RELEASE/reference/htmlsingle/#howto)
